@@ -12,9 +12,9 @@ I'm a Computer Engineering student at UMass Amherst (graduating May 2027) and I 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**CyberFusion**](https://github.com/SStevenB/cyberfusion-complete) ([live demo](https://sstevenb.github.io/cyberfusion-complete/)) | Threat intel platform that pulls 5 live feeds (NVD, CISA KEV, HIBP, Shodan, GreyNoise) into one risk picture, with an 8-rule MITRE ATT&CK correlation engine and 70 tests | Python, FastAPI, React, Docker, Ollama |
+| [**CyberFusion**](https://github.com/SStevenB/cyberfusion-complete) ([live demo](https://sstevenb.github.io/cyberfusion-complete/)) | Threat intel platform that pulls 5 live feeds (NVD, CISA KEV, HIBP, Shodan, GreyNoise) into one risk picture, with an 8-rule MITRE ATT&CK correlation engine and 78 tests | Python, FastAPI, React, Docker, Ollama |
 | [**DIY DJ Deck**](https://github.com/SStevenB/diy-dj-deck-stm32) | Real-time 44.1 kHz audio on an STM32 with a circular-buffer echo, plus a custom KiCad PCB with a PWM-tuned Sallen-Key filter (100 Hz to 12 kHz) | C, STM32, KiCad 9 |
-| [**Personal site**](https://stevenscaria.vercel.app) | My portfolio, designed to look like a datasheet in light mode and an oscilloscope in dark mode | Next.js, TypeScript, Tailwind |
+| [**Personal site**](https://stevenscaria.vercel.app) | My portfolio, with case studies for CyberFusion and the DJ Deck | Next.js, TypeScript |
 | **NightSight** (team, private) | Thermal + radar animal detection for cars, 17 test modules in GitHub Actions CI | Python, YOLO, Raspberry Pi |
 | **UMass Battlebots** | Co-captain and systems lead, ESP-32 control stack with a failsafe that cuts power on signal loss | ESP-32, Arduino, CAD |
 
